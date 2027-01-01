@@ -48,7 +48,7 @@ The project demonstrates practical knowledge of web development, REST API consum
 
 ### Backend Repository
 
-[Address Management Backend API](https://github.com/Rodrigo-TL/Projeto_Final_JAVA_Back-End)
+[Address Management Backend API](https://github.com/Rodrigo-TL/address-management-api)
 
 ---
 
@@ -104,7 +104,7 @@ O projeto demonstra conhecimentos práticos em desenvolvimento web, consumo de A
 
 ### Repositório Backend
 
-[API de Gerenciamento de Endereços](https://github.com/Rodrigo-TL/Projeto_Final_JAVA_Back-End)
+[API de Gerenciamento de Endereços](https://github.com/Rodrigo-TL/address-management-api)
 
 ---
 
@@ -233,11 +233,12 @@ http://localhost:8080/api/enderecos
 ### 1. Clone the Repository | Clonar o Repositório
 
 ```bash
-git clone https://github.com/Rodrigo-TL/Projeto_Final_JAVA-Front-End.git
+git clone https://github.com/Rodrigo-TL/address-management-frontend.git
+
 ```
 
 ```bash
-cd Projeto_Final_JAVA-Front-End
+cd address-management-frontend
 ```
 
 ### 2. Start the Backend | Iniciar o Backend
@@ -246,7 +247,7 @@ Follow the instructions in the backend repository.
 
 Siga as instruções disponíveis no repositório backend.
 
-[Backend Setup and Documentation](https://github.com/Rodrigo-TL/Projeto_Final_JAVA_Back-End)
+[Backend Setup and Documentation](https://github.com/Rodrigo-TL/address-management-api)
 
 Make sure the backend is running on port `8080`.
 
