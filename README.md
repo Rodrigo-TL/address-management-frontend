@@ -54,6 +54,18 @@ The project demonstrates practical knowledge of web development, REST API consum
 
 ## Português
 
+> 🎓 **Final Course Project | Projeto Final de Curso**
+>
+> **SENAI Brasília — 2026**
+>
+> Java Backend Developer | Desenvolvedor Java Backend
+>
+> 200 hours | 200 horas
+>
+> Frontend component of the final course project, developed to demonstrate practical skills in REST API integration, asynchronous JavaScript and client-server communication.
+>
+> Componente frontend do projeto final de curso, desenvolvido para demonstrar competências práticas em integração de APIs REST, programação assíncrona com JavaScript e comunicação cliente-servidor.
+
 ### Sobre o Projeto
 
 Esta aplicação web foi desenvolvida como componente frontend do projeto final do curso de Desenvolvedor Java Backend do SENAI.
